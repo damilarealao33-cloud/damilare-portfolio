@@ -603,17 +603,4 @@
   border-top: 1px solid var(--border);
 }
 
-/* Toast Notification */
-.copy-feedback {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  color: var(--green);
-  opacity: 0;
-  transform: translateY(4px);
-  transition: opacity var(--duration-fast) ease, transform var(--duration-fast) ease;
-}
 
-.copy-feedback.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
