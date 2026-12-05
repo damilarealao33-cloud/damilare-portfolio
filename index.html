@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Damilare Alao, Full-Stack Software Engineer building responsive websites and web applications.">
+  <meta name="author" content="Damilare Alao">
+  <meta name="theme-color" content="#09090b">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Damilare Alao — Full-Stack Software Engineer">
+  <meta property="og:description"
+    content="Full-Stack Software Engineer building responsive websites and web applications.">
+  <meta property="og:image" content="portfolio screenshot/vai.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Damilare Alao — Full-Stack Software Engineer">
+  <meta name="twitter:description"
+    content="Full-Stack Software Engineer building responsive websites and web applications.">
+
+  <title>Damilare Alao — Full-Stack Software Engineer</title>
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f59e0b' font-family='monospace' font-weight='700' font-size='16'%3ED%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="site-shell">
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#home" aria-label="Damilare Alao home">
+        <span class="brand-name">DAMILARE ALAO<span> / FULL-STACK SOFTWARE ENGINEER</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about" data-nav="about">About</a>
+        <a href="#work" data-nav="work">Projects</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a class="nav-contact" href="#contact" data-nav="contact">Let's Connect <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. HERO / INTRODUCTION -->
+      <section class="hero section-pad" id="home">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">BASED IN NIGERIA</p>
+            <h1>Damilare <span class="serif-word">Alao.</span></h1>
+            <p class="hero-role">FULL-STACK SOFTWARE ENGINEER</p>
+            <p class="hero-lead">I build modern web applications, creating seamless experiences from the user interface
+              to the systems powering them.</p>
+            <p class="hero-description">I’m a Full-Stack Software Engineer interested in building practical, reliable
+              and user-focused digital solutions. I enjoy working across the different layers of web development, from
+              designing responsive interfaces to implementing backend functionality and connecting applications to
+              databases and services.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">Explore My Work <span aria-hidden="true">↘</span></a>
+              <a class="button button-outline" href="#contact">Let's Connect <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT -->
+      <section class="about-section section-pad" id="about" aria-labelledby="about-heading">
+        <div class="about-layout">
+          <div class="about-heading-col">
+            <p class="eyebrow accent">ABOUT</p>
+            <h2 id="about-heading">Focused on functional, <span class="serif-word">well-structured</span> products.
+            </h2>
+          </div>
+          <div class="about-body">
+            <p class="about-copy">
+              I’m a Full-Stack Software Engineer passionate about turning ideas into functional, well-structured digital
+              products.
+            </p>
+            <p class="about-copy">
+              My work focuses on building websites and web applications that combine thoughtful user experiences with
+              reliable functionality. I enjoy understanding how different parts of an application work together, from
+              the frontend interfaces users interact with to the backend processes, databases and services that support
+              them.
+            </p>
+            <p class="about-copy">
+              I work with technologies such as HTML, CSS, JavaScript, WordPress, PHP and Firebase, and I’m expanding my
+              backend development toolkit with Node.js and Nodemailer.
+            </p>
+            <p class="about-copy">
+              Beyond writing code, I value clean structure, maintainability, responsive design and solving problems in
+              a practical way. I approach each project with attention to detail and a willingness to keep learning,
+              improve my process and deliver solutions that serve their intended purpose.
+            </p>
+            <p class="about-copy">
+              My goal is to continue growing as an engineer while building useful digital experiences that make a real
+              difference.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FEATURED PROJECTS -->
+      <section class="work-section section-pad" id="work" aria-labelledby="work-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow accent">FEATURED PROJECTS</p>
+            <h2 id="work-heading">Selected <span class="serif-word">work.</span></h2>
+          </div>
+          <p class="section-intro">Five completed web projects spanning organisational sites, web applications, and
+            responsive front-end builds.</p>
+        </div>
+
+        <div class="filter-bar" role="region" aria-label="Filter projects by category">
+          <div class="filter-group" role="tablist" aria-label="Project categories">
+            <button class="filter-btn is-active" type="button" role="tab" aria-selected="true"
+              data-filter="all">All</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false"
+              data-filter="wordpress">WordPress</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="web-app">Web
+              App</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false"
+              data-filter="website">Websites</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="demo">Demos</button>
+          </div>
+          <span class="filter-count" id="filter-count" aria-live="polite">Showing 5 of 5 projects</span>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01: Visionary Africa Initiative (VAI) -->
+          <article class="project-card project-card-featured" data-category="wordpress" data-project="vai">
+            <div class="project-visual">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div>visionaryafricainitiative.org</div>
+              </div>
+              <div class="project-screenshot-wrap">
+                <img class="project-screenshot" src="portfolio screenshot/vai.png"
+                  alt="Visionary Africa Initiative website screenshot" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category-badge">01 / WORDPRESS</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">Visionary Africa Initiative (VAI)</h3>
+              <p class="project-summary">Nonprofit and leadership initiative website structured to communicate the
+                organisation's vision, programmes, and ways for supporters to get involved.</p>
+              <div class="tag-list">
+                <span>WordPress</span>
+                <span>PHP</span>
+                <span>CSS</span>
+                <span>Responsive Design</span>
+              </div>
+              <div class="project-links">
+                <a class="button-card-primary" href="https://visionaryafricainitiative.org/" target="_blank"
+                  rel="noopener">View Project <span aria-hidden="true">↗</span></a>
+                <button class="button-ghost" type="button" data-modal-trigger="vai">Project details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: DLuxe Affairs -->
+          <article class="project-card" data-category="web-app" data-project="dluxe">
+            <div class="project-visual">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div>d-luxe-web.web.app</div>
+              </div>
+              <div class="project-screenshot-wrap">
+                <img class="project-screenshot" src="portfolio screenshot/dluxe-affairs.png"
+                  alt="DLuxe Affairs event booking website screenshot" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category-badge">02 / WEB APPLICATION</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">DLuxe Affairs</h3>
+              <p class="project-summary">Event booking and management website that lets visitors submit event requests
+                and helps the admin review enquiries and update request statuses.</p>
+              <div class="tag-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Firebase</span>
+                <span>Firestore</span>
+              </div>
+              <div class="project-links">
+                <a class="button-card-primary" href="https://d-luxe-web.web.app/" target="_blank" rel="noopener">View
+                  Project <span aria-hidden="true">↗</span></a>
+                <button class="button-ghost" type="button" data-modal-trigger="dluxe">Project details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Africana Restaurant -->
+          <article class="project-card" data-category="website" data-project="africana">
+            <div class="project-visual">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div>africana-restaurant.vercel.app</div>
+              </div>
+              <div class="project-screenshot-wrap">
+                <img class="project-screenshot" src="portfolio screenshot/africana.png"
+                  alt="Africana Restaurant website screenshot" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category-badge">03 / WEBSITE</span>
+                <span>2026</span>
+              </div>
+              <h3 class="project-title">Africana Restaurant</h3>
+              <p class="project-summary">Africana is a modern Nigerian restaurant website built to showcase Nigerian
+                cuisine, pastries, drinks, and restaurant services. It features a warm, contemporary design inspired by
+                Nigerian food culture.</p>
+              <div class="tag-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Vanilla JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a class="button-card-primary" href="https://africana-restaurant.vercel.app" target="_blank"
+                  rel="noopener">View Project <span aria-hidden="true">↗</span></a>
+                <button class="button-ghost" type="button" data-modal-trigger="africana">Project details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: Clothing Store -->
+          <article class="project-card" data-category="demo" data-project="clothing">
+            <div class="project-visual">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div>clothing-store-cda5f.web.app</div>
+              </div>
+              <div class="project-screenshot-wrap">
+                <img class="project-screenshot" src="portfolio screenshot/clothing-store.png"
+                  alt="Clothing Store website screenshot" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category-badge is-demo">04 / E-COMMERCE</span>
+                <span>2024</span>
+              </div>
+              <h3 class="project-title">Clothing Store</h3>
+              <p class="project-summary">Fashion and clothing website showcasing contemporary product presentation,
+                structured collection sections, and responsive mobile-first styling.</p>
+              <div class="tag-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Firebase</span>
+                <span>Firestore</span>
+              </div>
+              <div class="project-links">
+                <a class="button-card-primary" href="https://clothing-store-cda5f.web.app/index.html" target="_blank"
+                  rel="noopener">View Project <span aria-hidden="true">↗</span></a>
+                <button class="button-ghost" type="button" data-modal-trigger="clothing">Project details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05: FrieslandCampina Demo -->
+          <article class="project-card" data-category="demo" data-project="friesland">
+            <div class="project-visual">
+              <div class="browser-bar">
+                <span></span><span></span><span></span>
+                <div>frieslandcampinademo.web.app</div>
+              </div>
+              <div class="project-screenshot-wrap">
+                <img class="project-screenshot" src="portfolio screenshot/frieslandcampinademo.png"
+                  alt="FrieslandCampina Demo corporate website screenshot" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category-badge is-demo">05 / CORPORATE DEMO</span>
+                <span>2024</span>
+              </div>
+              <h3 class="project-title">FrieslandCampina Demo</h3>
+              <p class="project-summary">Corporate website demonstration project presenting product portfolio
+                highlights, brand storytelling, and a responsive layout structure.</p>
+              <div class="tag-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+              </div>
+              <div class="project-links">
+                <a class="button-card-primary" href="https://frieslandcampinademo.web.app/" target="_blank"
+                  rel="noopener">View Project <span aria-hidden="true">↗</span></a>
+                <button class="button-ghost" type="button" data-modal-trigger="friesland">Project details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. TECHNICAL SKILLS -->
+      <section class="skills-section section-pad" id="skills" aria-labelledby="skills-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow accent">TECHNICAL SKILLS</p>
+            <h2 id="skills-heading">Tools &amp; <span class="serif-word">technologies.</span></h2>
+          </div>
+          <p class="section-intro">The core languages, platforms, and tools I use to design, build, and maintain web
+            projects.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <span class="skill-group-num">01</span>
+            <h3>Frontend Development</h3>
+            <ul class="skill-items">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Web Design</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-num">02</span>
+            <h3>Backend Development</h3>
+            <ul class="skill-items">
+              <li>PHP</li>
+              <li>Node.js</li>
+              <li>Nodemailer</li>
+              <li>Firebase</li>
+              <li>Firestore</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-num">03</span>
+            <h3>CMS &amp; Platforms</h3>
+            <ul class="skill-items">
+              <li>WordPress</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-num">04</span>
+            <h3>Development Tools</h3>
+            <ul class="skill-items">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>LocalWP</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. EXPERIENCE & EDUCATION -->
+      <section class="experience-section section-pad" id="experience" aria-labelledby="experience-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow accent">BACKGROUND</p>
+            <h2 id="experience-heading">Experience &amp; <span class="serif-word">education.</span></h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-label">EXPERIENCE</div>
+            <div class="timeline-content">
+              <h3>Freelance Web Developer</h3>
+              <p>Designing and developing responsive websites, WordPress platforms, and Firebase-powered web
+                applications for clients and demonstration builds.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-label">EDUCATION</div>
+            <div class="timeline-content">
+              <h3>BSc Computer Science Graduate</h3>
+              <p class="timeline-place">ESEP Le Berger Université, Cotonou</p>
+              <p>Completed a Bachelor of Science degree in Computer Science covering programming fundamentals, web
+                technologies, and software development principles.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. CONTACT -->
+      <section class="contact-section section-pad" id="contact" aria-labelledby="contact-heading">
+        <div class="contact-top">
+          <p class="eyebrow accent">CONTACT</p>
+          <span class="mono">BASED IN NIGERIA · AVAILABLE REMOTELY</span>
+        </div>
+        <h2 id="contact-heading">Let’s Build Something <span class="serif-word">Meaningful.</span></h2>
+        <p class="contact-copy">Have a project in mind, need a website or application, or looking to collaborate? I’d be
+          glad to hear from you. Let’s discuss how we can turn your idea into a practical digital solution.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:damilarealao33@gmail.com?subject=Project%20Inquiry">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            Let’s Discuss a Project
+          </a>
+          <a class="button button-outline" href="https://github.com/damilarealao33-cloud" target="_blank"
+            rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+              </path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            Visit My GitHub
+          </a>
+          <a class="button button-outline" href="https://wa.me/2348121657931" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+              </path>
+            </svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+        <div class="contact-bottom">
+          <span>damilarealao33@gmail.com</span>
+          <a href="#home">BACK TO TOP ↑</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. FOOTER -->
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home" aria-label="Damilare Alao home">
+        <span class="brand-name">DAMILARE ALAO<span> / FULL-STACK SOFTWARE ENGINEER</span></span>
+      </a>
+      <nav class="footer-links" aria-label="Footer social and contact links">
+        <a href="https://github.com/damilarealao33-cloud" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:damilarealao33@gmail.com?subject=Project%20Inquiry">Email</a>
+        <a href="https://wa.me/2348121657931" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#work">Projects</a>
+      </nav>
+      <span>© <span id="year">2026</span> DAMILARE ALAO</span>
+    </footer>
+  </div>
+
+  <!-- ACCESSIBLE PROJECT DETAILS MODAL -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <span class="modal-meta" id="modal-meta"></span>
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close project details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-image-frame">
+        <img id="modal-image" src="" alt="">
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-role" id="modal-role"></p>
+      <p class="modal-description" id="modal-description"></p>
+      <div class="tag-list" id="modal-tags"></div>
+      <div class="modal-actions">
+        <a class="button-card-primary" id="modal-live-link" href="#" target="_blank" rel="noopener">View Project
+          <span aria-hidden="true">↗</span></a>
+        <a class="button-ghost" id="modal-enquiry-link" href="#contact">Discuss a similar project</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+
+</html>
