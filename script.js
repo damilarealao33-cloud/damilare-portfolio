@@ -1,3 +1,5 @@
+// Damilare Alao Portfolio — Interactive Enhancements
+
 (() => {
   const header = document.getElementById("site-header");
   const menuToggle = document.querySelector(".menu-toggle");
@@ -37,7 +39,7 @@
   }
 
   // 3. Header Scroll Elevation & Active Section Scroll-Spy
-  const sections = ["work", "services", "about", "contact"]
+  const sections = ["about", "work", "skills", "experience", "contact"]
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -122,7 +124,7 @@
       ],
       tags: ["WordPress", "PHP", "CSS", "Responsive Design"],
       liveUrl: "https://visionaryafricainitiative.org/",
-      liveLabel: "View live website"
+      liveLabel: "View Project"
     },
     dluxe: {
       meta: "02 / CLIENT PROJECT · WEB APP · 2026",
@@ -139,10 +141,28 @@
       ],
       tags: ["HTML & CSS", "JavaScript", "Firebase", "Firestore"],
       liveUrl: "https://d-luxe-web.web.app/",
-      liveLabel: "View live website"
+      liveLabel: "View Project"
+    },
+    africana: {
+      meta: "03 / WEBSITE · 2026",
+      title: "Africana Restaurant",
+      role: "Role: Web Design & Front-End Development",
+      image: "portfolio screenshot/africana.png",
+      alt: "Africana Restaurant website screenshot",
+      description:
+        "Africana is a modern Nigerian restaurant website built to showcase Nigerian cuisine, pastries, drinks, and restaurant services with a warm, contemporary design inspired by Nigerian food culture.",
+      highlights: [
+        "Responsive homepage with a food photography hero section and mobile-to-desktop navigation.",
+        "Interactive menu with category filters and a food gallery featuring an interactive lightbox.",
+        "About page sharing the restaurant's story and food philosophy, plus a contact page with restaurant details.",
+        "Reservation form that prepares booking details directly for WhatsApp."
+      ],
+      tags: ["HTML5", "CSS3", "Vanilla JavaScript"],
+      liveUrl: "https://africana-restaurant.vercel.app",
+      liveLabel: "View Project"
     },
     clothing: {
-      meta: "03 / CONCEPT DEMO · E-COMMERCE · 2024",
+      meta: "04 / CONCEPT DEMO · E-COMMERCE · 2024",
       title: "Clothing Store Demo",
       role: "Role: UI Concept & Front-End Development",
       image: "portfolio screenshot/clothing-store.png",
@@ -156,10 +176,10 @@
       ],
       tags: ["HTML5 & CSS3", "JavaScript", "Firebase", "Firestore"],
       liveUrl: "https://clothing-store-cda5f.web.app/index.html",
-      liveLabel: "Explore live demo"
+      liveLabel: "View Project"
     },
     friesland: {
-      meta: "04 / CONCEPT DEMO · CORPORATE · 2024",
+      meta: "05 / CONCEPT DEMO · CORPORATE · 2024",
       title: "FrieslandCampina Demo",
       role: "Role: UI Concept & Front-End Development",
       image: "portfolio screenshot/frieslandcampinademo.png",
@@ -173,7 +193,7 @@
       ],
       tags: ["HTML5 & CSS3", "JavaScript", "Responsive Design", "Firebase Hosting"],
       liveUrl: "https://frieslandcampinademo.web.app/",
-      liveLabel: "Explore live demo"
+      liveLabel: "View Project"
     }
   };
 
@@ -202,12 +222,14 @@
     modalImage.alt = data.alt;
     modalDescription.textContent = data.description;
 
-    modalHighlights.innerHTML = "";
-    data.highlights.forEach((item) => {
-      const li = document.createElement("li");
-      li.textContent = item;
-      modalHighlights.appendChild(li);
-    });
+    if (modalHighlights) {
+      modalHighlights.innerHTML = "";
+      data.highlights.forEach((item) => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        modalHighlights.appendChild(li);
+      });
+    }
 
     modalTags.innerHTML = "";
     data.tags.forEach((tag) => {
@@ -270,41 +292,16 @@
     });
   }
 
-  // 6. One-Click Email Copy
-  const copyBtn = document.getElementById("copy-email-btn");
-  const copyFeedback = document.getElementById("copy-feedback");
-  let copyTimer = null;
-
-  if (copyBtn && copyFeedback) {
-    copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.getAttribute("data-email");
-      if (!email) return;
-
-      try {
-        await navigator.clipboard.writeText(email);
-        copyFeedback.textContent = "Email copied to clipboard";
-      } catch {
-        copyFeedback.textContent = email;
-      }
-
-      copyFeedback.classList.add("is-visible");
-      clearTimeout(copyTimer);
-      copyTimer = setTimeout(() => {
-        copyFeedback.classList.remove("is-visible");
-      }, 2800);
-    });
-  }
-
-  // 7. Staggered Scroll Reveal (Respecting Reduced Motion)
+  // 6. Staggered Scroll Reveal (Respecting Reduced Motion)
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if ("IntersectionObserver" in window && !prefersReducedMotion) {
     const revealTargets = document.querySelectorAll(
-      ".section-heading, .project-card, .service-item, .about-profile-card, .about-content, .contact-section h2"
+      ".section-heading, .about-heading-col, .about-body, .project-card, .skill-group, .timeline-item, .contact-section h2"
     );
 
     revealTargets.forEach((element, index) => {
       element.classList.add("reveal-pending");
-      if (element.classList.contains("project-card") || element.classList.contains("service-item")) {
+      if (element.classList.contains("project-card") || element.classList.contains("skill-group")) {
         element.style.setProperty("--reveal-delay", `${(index % 4) * 70}ms`);
       }
     });
